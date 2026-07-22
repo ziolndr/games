@@ -9,8 +9,7 @@
     "video_game"
   ],
   "sources": [
-    "games",
-    "rawg"
+    "games"
   ],
   "tagline": "Find games by the experience you mean.",
   "placeholder": "Describe the experience, mechanic, world, or feeling.",
@@ -20,5 +19,7 @@
     "a game that makes bureaucracy feel mythic"
   ],
   "accent": "#ffe0ba",
-  "renderer": "game-v1"
+  "renderer": "game-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/games"
 }
