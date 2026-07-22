@@ -1,0 +1,24 @@
+{
+  "slug": "games",
+  "name": "GAMES",
+  "repo": "agi-games",
+  "domain": "games.actualgeneralintelligence.com",
+  "filter": "games",
+  "types": [
+    "game",
+    "video_game"
+  ],
+  "sources": [
+    "games",
+    "rawg"
+  ],
+  "tagline": "Find games by the experience you mean.",
+  "placeholder": "Describe the experience, mechanic, world, or feeling.",
+  "examples": [
+    "a lonely exploration game that never feels empty",
+    "tactical combat where positioning matters more than reflexes",
+    "a game that makes bureaucracy feel mythic"
+  ],
+  "accent": "#ffe0ba",
+  "renderer": "game-v1"
+}

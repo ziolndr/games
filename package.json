@@ -1,0 +1,9 @@
+{
+  "name": "agi-games",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Find games by the experience you mean.",
+  "scripts": {
+    "dev": "python3 server.py --port 8811"
+  }
+}
